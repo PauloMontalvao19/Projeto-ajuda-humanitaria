@@ -1,0 +1,123 @@
+body{ background-color: darkslategrey;
+      color: cornsilk;
+
+}
+
+.container{ border-radius: 38px;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            font-size: 30px;
+            font-style: italic;
+            border-width: 7px;
+            animation-name: spider;
+            animation-duration: 25s;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+            padding: 20px;
+            margin: 20px;
+
+}
+
+@keyframes spider{
+    0%{
+        transform: translateX(7vw);
+        
+    }
+    50%{ transform: translateX(-10vw);
+
+    }
+    100%{ transform: translateX(7vw);
+
+    }
+}
+
+.box{ border-radius: 38px;
+      font-family: Arial, Helvetica, sans-serif;
+      text-align: center;
+      font-size: 30px;
+      font-style: italic;
+      border-width: 7px;
+      animation-name: spider;
+      animation-duration: 25s;
+      animation-timing-function: ease-in-out;
+      animation-iteration-count: infinite;
+      padding: 20px;
+      margin: 20px;
+
+}
+
+.btn{
+    background-color: blue;
+      border-radius: 30px;
+      border-color: #ffffff;
+      width: 150px;
+      height: 70px;
+      margin: 20px;
+      flex-direction: initial;
+      
+}
+
+.link{ color: #ffffff;
+       font-family: Verdana, Geneva, Tahoma, sans-serif;
+       font-size: 28px;
+}
+
+.btn-two{ background-color: red;
+      border-radius: 30px;
+      border-color: #ffffff;
+      width: 150px;
+      height: 70px;
+      margin: 20px;
+      
+}
+
+.link-two{ color: #ffffff;
+       font-family: Verdana, Geneva, Tahoma, sans-serif;
+       font-size: 20px;
+}
+
+.btn-three{ background-color: darkgreen;
+      border-radius: 30px;
+      border-color: #ffffff;
+      width: 150px;
+      height: 70px;
+      margin: 20px;
+      
+
+}
+
+.link-three{ color:#ffffff;
+             font-family: Verdana, Geneva, Tahoma, sans-serif;
+             font-size: 20px;
+}
+
+
+h1{ font-size: 55px;
+    color: goldenrod;
+
+}
+
+.subtittle{ font-size: 30px;
+
+}
+
+.subtittle-2{ font-size: 20px;
+
+}
+
+.btn-4{
+      border-radius: 30px;
+      border-color: #ffffff;
+      width: 150px;
+      height: 70px;
+      margin: 20px;
+      background-color: maroon;
+
+}
+
+.link-four{ color:#ffffff;
+           font-family: Verdana, Geneva, Tahoma, sans-serif;
+           font-size: 20px;
+
+}
+
